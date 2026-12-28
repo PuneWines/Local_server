@@ -1,0 +1,82 @@
+2026-12-24 15:58:23 [[32minfo[39m]: Sync started — mode: explicit dates (115), trigger: manual, stores: MADHURA(115d)
+2026-12-24 15:58:24 [[32minfo[39m]: Raw MSSQL pool connected for store "MADHURA" (103.200.105.61/MDW2526_B)
+2026-12-24 15:58:40 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-01 (no longer match current SQL Server data)
+2026-12-24 15:58:40 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-01: 958 rows upserted, 1 stale removed
+2026-12-24 15:58:53 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-02 (no longer match current SQL Server data)
+2026-12-24 15:58:54 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-02: 962 rows upserted, 1 stale removed
+2026-12-24 15:59:10 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-03 (no longer match current SQL Server data)
+2026-12-24 15:59:10 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-03: 958 rows upserted, 1 stale removed
+2026-12-24 15:59:26 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-04 (no longer match current SQL Server data)
+2026-12-24 15:59:27 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-04: 958 rows upserted, 1 stale removed
+2026-12-24 15:59:38 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-05 (no longer match current SQL Server data)
+2026-12-24 15:59:39 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-05: 957 rows upserted, 1 stale removed
+2026-12-24 15:59:52 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-06 (no longer match current SQL Server data)
+2026-12-24 15:59:52 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-06: 947 rows upserted, 1 stale removed
+2026-12-24 16:00:04 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-07 (no longer match current SQL Server data)
+2026-12-24 16:00:04 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-07: 976 rows upserted, 1 stale removed
+2026-12-24 16:00:18 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-08 (no longer match current SQL Server data)
+2026-12-24 16:00:18 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-08: 973 rows upserted, 1 stale removed
+2026-12-24 16:00:35 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-09 (no longer match current SQL Server data)
+2026-12-24 16:00:36 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-09: 975 rows upserted, 1 stale removed
+2026-12-24 16:00:48 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-10 (no longer match current SQL Server data)
+2026-12-24 16:00:49 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-10: 980 rows upserted, 1 stale removed
+2026-12-24 16:01:04 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-11 (no longer match current SQL Server data)
+2026-12-24 16:01:05 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-11: 980 rows upserted, 1 stale removed
+2026-12-24 16:01:19 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-12 (no longer match current SQL Server data)
+2026-12-24 16:01:19 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-12: 993 rows upserted, 1 stale removed
+2026-12-24 16:01:37 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-13 (no longer match current SQL Server data)
+2026-12-24 16:01:37 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-13: 984 rows upserted, 1 stale removed
+2026-12-24 16:01:49 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-14 (no longer match current SQL Server data)
+2026-12-24 16:01:49 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-14: 976 rows upserted, 1 stale removed
+2026-12-24 16:02:03 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-15 (no longer match current SQL Server data)
+2026-12-24 16:02:03 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-15: 976 rows upserted, 1 stale removed
+2026-12-24 16:02:16 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-16 (no longer match current SQL Server data)
+2026-12-24 16:02:17 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-16: 985 rows upserted, 1 stale removed
+2026-12-24 16:02:33 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-17 (no longer match current SQL Server data)
+2026-12-24 16:02:34 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-17: 979 rows upserted, 1 stale removed
+2026-12-24 16:02:47 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-18 (no longer match current SQL Server data)
+2026-12-24 16:02:48 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-18: 997 rows upserted, 1 stale removed
+2026-12-24 16:03:02 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-19 (no longer match current SQL Server data)
+2026-12-24 16:03:03 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-19: 994 rows upserted, 1 stale removed
+2026-12-24 16:03:16 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-20 (no longer match current SQL Server data)
+2026-12-24 16:03:16 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-20: 992 rows upserted, 1 stale removed
+2026-12-24 16:03:29 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-21 (no longer match current SQL Server data)
+2026-12-24 16:03:29 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-21: 996 rows upserted, 1 stale removed
+2026-12-24 16:03:45 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-22 (no longer match current SQL Server data)
+2026-12-24 16:03:46 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-22: 995 rows upserted, 1 stale removed
+2026-12-24 16:04:03 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-23 (no longer match current SQL Server data)
+2026-12-24 16:04:03 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-23: 1025 rows upserted, 1 stale removed
+2026-12-24 16:04:16 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-24 (no longer match current SQL Server data)
+2026-12-24 16:04:16 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-24: 1043 rows upserted, 1 stale removed
+2026-12-24 16:04:34 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-25 (no longer match current SQL Server data)
+2026-12-24 16:04:35 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-25: 1034 rows upserted, 1 stale removed
+2026-12-24 16:04:59 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-26 (no longer match current SQL Server data)
+2026-12-24 16:05:00 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-26: 1040 rows upserted, 1 stale removed
+2026-12-24 16:05:23 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-27 (no longer match current SQL Server data)
+2026-12-24 16:05:23 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-27: 1031 rows upserted, 1 stale removed
+2026-12-24 16:05:37 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-28 (no longer match current SQL Server data)
+2026-12-24 16:05:38 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-28: 1065 rows upserted, 1 stale removed
+2026-12-24 16:05:53 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-29 (no longer match current SQL Server data)
+2026-12-24 16:05:53 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-29: 1073 rows upserted, 1 stale removed
+2026-12-24 16:06:13 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-09-30 (no longer match current SQL Server data)
+2026-12-24 16:06:14 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-09-30: 1092 rows upserted, 1 stale removed
+2026-12-24 16:06:29 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-01 (no longer match current SQL Server data)
+2026-12-24 16:06:30 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-01: 1088 rows upserted, 1 stale removed
+2026-12-24 16:06:53 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-02 (no longer match current SQL Server data)
+2026-12-24 16:06:53 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-02: 1077 rows upserted, 1 stale removed
+2026-12-24 16:07:09 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-03 (no longer match current SQL Server data)
+2026-12-24 16:07:09 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-03: 1084 rows upserted, 1 stale removed
+2026-12-24 16:07:25 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-04 (no longer match current SQL Server data)
+2026-12-24 16:07:26 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-04: 1076 rows upserted, 1 stale removed
+2026-12-24 16:07:41 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-05 (no longer match current SQL Server data)
+2026-12-24 16:07:41 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-05: 1110 rows upserted, 1 stale removed
+2026-12-24 16:07:55 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-06 (no longer match current SQL Server data)
+2026-12-24 16:07:55 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-06: 1016 rows upserted, 1 stale removed
+2026-12-24 16:08:11 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-07 (no longer match current SQL Server data)
+2026-12-24 16:08:11 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-07: 1033 rows upserted, 1 stale removed
+2026-12-24 16:08:29 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-08 (no longer match current SQL Server data)
+2026-12-24 16:08:29 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-08: 1030 rows upserted, 1 stale removed
+2026-12-24 16:08:41 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-09 (no longer match current SQL Server data)
+2026-12-24 16:08:41 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-09: 1047 rows upserted, 1 stale removed
+2026-12-24 16:08:57 [[33mwarn[39m]: [MADHURA] Removed 1 stale row(s) for 2026-10-10 (no longer match current SQL Server data)
+2026-12-24 16:08:58 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-10: 1047 rows upserted, 1 stale removed

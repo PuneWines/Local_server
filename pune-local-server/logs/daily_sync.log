@@ -1,0 +1,445 @@
+2026-10-19 13:00:00 [[32minfo[39m]: Raw MSSQL pool connected (stored-procedure reports)
+2026-10-19 13:00:22 [[32minfo[39m]: Stock balance sync complete for 2026-10-19: 810 rows upserted into Supabase
+2026-10-19 13:00:22 [[32minfo[39m]: Synced 2026-10-19: 810 rows
+2026-10-19 13:00:22 [[32minfo[39m]: Skip 2026-10-18: already has data in Supabase
+2026-10-19 13:00:22 [[32minfo[39m]: Skip 2026-10-17: already has data in Supabase
+2026-10-19 13:00:23 [[32minfo[39m]: Skip 2026-10-16: already has data in Supabase
+2026-10-19 13:00:24 [[32minfo[39m]: Skip 2026-10-15: already has data in Supabase
+2026-10-19 13:00:24 [[32minfo[39m]: Skip 2026-10-14: already has data in Supabase
+2026-10-19 13:00:24 [[32minfo[39m]: Skip 2026-10-13: already has data in Supabase
+2026-10-19 13:00:24 [[32minfo[39m]: Skip 2026-10-12: already has data in Supabase
+2026-10-20 13:00:01 [[32minfo[39m]: Raw MSSQL pool connected for store "FRIENDS" (103.164.240.66/FW2526_BN)
+2026-10-20 13:00:39 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-20: 802 rows upserted into Supabase
+2026-10-20 13:00:39 [[32minfo[39m]: [FRIENDS] Synced 2026-10-20: 802 rows
+2026-10-20 13:00:40 [[32minfo[39m]: [FRIENDS] Skip 2026-09-01: already has data in Supabase
+2026-10-20 13:00:40 [[32minfo[39m]: [FRIENDS] Skip 2026-09-02: already has data in Supabase
+2026-10-20 13:00:41 [[32minfo[39m]: [FRIENDS] Skip 2026-09-03: already has data in Supabase
+2026-10-20 13:00:41 [[32minfo[39m]: [FRIENDS] Skip 2026-09-04: already has data in Supabase
+2026-10-20 13:00:42 [[32minfo[39m]: [FRIENDS] Skip 2026-09-05: already has data in Supabase
+2026-10-20 13:00:43 [[32minfo[39m]: [FRIENDS] Skip 2026-09-06: already has data in Supabase
+2026-10-20 13:00:43 [[32minfo[39m]: [FRIENDS] Skip 2026-09-07: already has data in Supabase
+2026-10-20 13:00:44 [[32minfo[39m]: [FRIENDS] Skip 2026-09-08: already has data in Supabase
+2026-10-20 13:00:44 [[32minfo[39m]: [FRIENDS] Skip 2026-09-09: already has data in Supabase
+2026-10-20 13:00:45 [[32minfo[39m]: [FRIENDS] Skip 2026-09-10: already has data in Supabase
+2026-10-20 13:00:45 [[32minfo[39m]: [FRIENDS] Skip 2026-09-11: already has data in Supabase
+2026-10-20 13:00:46 [[32minfo[39m]: [FRIENDS] Skip 2026-09-12: already has data in Supabase
+2026-10-20 13:00:46 [[32minfo[39m]: [FRIENDS] Skip 2026-09-13: already has data in Supabase
+2026-10-20 13:00:46 [[32minfo[39m]: [FRIENDS] Skip 2026-09-14: already has data in Supabase
+2026-10-20 13:00:47 [[32minfo[39m]: [FRIENDS] Skip 2026-09-15: already has data in Supabase
+2026-10-20 13:00:47 [[32minfo[39m]: [FRIENDS] Skip 2026-09-16: already has data in Supabase
+2026-10-20 13:00:48 [[32minfo[39m]: [FRIENDS] Skip 2026-09-17: already has data in Supabase
+2026-10-20 13:00:48 [[32minfo[39m]: [FRIENDS] Skip 2026-09-18: already has data in Supabase
+2026-10-20 13:00:49 [[32minfo[39m]: [FRIENDS] Skip 2026-09-19: already has data in Supabase
+2026-10-20 13:00:49 [[32minfo[39m]: [FRIENDS] Skip 2026-09-20: already has data in Supabase
+2026-10-20 13:00:49 [[32minfo[39m]: [FRIENDS] Skip 2026-09-21: already has data in Supabase
+2026-10-20 13:00:50 [[32minfo[39m]: [FRIENDS] Skip 2026-09-22: already has data in Supabase
+2026-10-20 13:00:50 [[32minfo[39m]: [FRIENDS] Skip 2026-09-23: already has data in Supabase
+2026-10-20 13:00:51 [[32minfo[39m]: [FRIENDS] Skip 2026-09-24: already has data in Supabase
+2026-10-20 13:00:51 [[32minfo[39m]: [FRIENDS] Skip 2026-09-25: already has data in Supabase
+2026-10-20 13:00:52 [[32minfo[39m]: [FRIENDS] Skip 2026-09-26: already has data in Supabase
+2026-10-20 13:00:52 [[32minfo[39m]: [FRIENDS] Skip 2026-09-27: already has data in Supabase
+2026-10-20 13:00:53 [[32minfo[39m]: [FRIENDS] Skip 2026-09-28: already has data in Supabase
+2026-10-20 13:00:53 [[32minfo[39m]: [FRIENDS] Skip 2026-09-29: already has data in Supabase
+2026-10-20 13:00:54 [[32minfo[39m]: [FRIENDS] Skip 2026-09-30: already has data in Supabase
+2026-10-20 13:00:54 [[32minfo[39m]: [FRIENDS] Skip 2026-10-01: already has data in Supabase
+2026-10-20 13:00:55 [[32minfo[39m]: [FRIENDS] Skip 2026-10-02: already has data in Supabase
+2026-10-20 13:00:55 [[32minfo[39m]: [FRIENDS] Skip 2026-10-03: already has data in Supabase
+2026-10-20 13:00:56 [[32minfo[39m]: [FRIENDS] Skip 2026-10-04: already has data in Supabase
+2026-10-20 13:00:56 [[32minfo[39m]: [FRIENDS] Skip 2026-10-05: already has data in Supabase
+2026-10-20 13:00:57 [[32minfo[39m]: [FRIENDS] Skip 2026-10-06: already has data in Supabase
+2026-10-20 13:00:57 [[32minfo[39m]: [FRIENDS] Skip 2026-10-07: already has data in Supabase
+2026-10-20 13:00:57 [[32minfo[39m]: [FRIENDS] Skip 2026-10-08: already has data in Supabase
+2026-10-20 13:00:58 [[32minfo[39m]: [FRIENDS] Skip 2026-10-09: already has data in Supabase
+2026-10-20 13:00:58 [[32minfo[39m]: [FRIENDS] Skip 2026-10-10: already has data in Supabase
+2026-10-20 13:00:59 [[32minfo[39m]: [FRIENDS] Skip 2026-10-11: already has data in Supabase
+2026-10-20 13:00:59 [[32minfo[39m]: [FRIENDS] Skip 2026-10-12: already has data in Supabase
+2026-10-20 13:01:00 [[32minfo[39m]: [FRIENDS] Skip 2026-10-13: already has data in Supabase
+2026-10-20 13:01:00 [[32minfo[39m]: [FRIENDS] Skip 2026-10-14: already has data in Supabase
+2026-10-20 13:01:00 [[32minfo[39m]: [FRIENDS] Skip 2026-10-15: already has data in Supabase
+2026-10-20 13:01:01 [[33mwarn[39m]: [FRIENDS] Gap found for 2026-10-16: no data in Supabase, backfilling now
+2026-10-20 13:01:41 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-16: 824 rows upserted into Supabase
+2026-10-20 13:01:41 [[32minfo[39m]: [FRIENDS] Backfilled 2026-10-16: 824 rows
+2026-10-20 13:01:41 [[33mwarn[39m]: [FRIENDS] Gap found for 2026-10-17: no data in Supabase, backfilling now
+2026-10-20 13:02:28 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-17: 828 rows upserted into Supabase
+2026-10-20 13:02:28 [[32minfo[39m]: [FRIENDS] Backfilled 2026-10-17: 828 rows
+2026-10-20 13:02:28 [[33mwarn[39m]: [FRIENDS] Gap found for 2026-10-18: no data in Supabase, backfilling now
+2026-10-20 13:03:18 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-18: 821 rows upserted into Supabase
+2026-10-20 13:03:18 [[32minfo[39m]: [FRIENDS] Backfilled 2026-10-18: 821 rows
+2026-10-20 13:03:18 [[33mwarn[39m]: [FRIENDS] Gap found for 2026-10-19: no data in Supabase, backfilling now
+2026-10-20 13:04:05 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-19: 810 rows upserted into Supabase
+2026-10-20 13:04:05 [[32minfo[39m]: [FRIENDS] Backfilled 2026-10-19: 810 rows
+2026-10-20 13:04:05 [[32minfo[39m]: Raw MSSQL pool connected for store "TLS" (111.125.249.72/VW2526_B)
+2026-10-20 13:04:14 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-20: 952 rows upserted into Supabase
+2026-10-20 13:04:14 [[32minfo[39m]: [TLS] Synced 2026-10-20: 952 rows
+2026-10-20 13:04:14 [[32minfo[39m]: [TLS] Skip 2026-09-01: already has data in Supabase
+2026-10-20 13:04:14 [[32minfo[39m]: [TLS] Skip 2026-09-02: already has data in Supabase
+2026-10-20 13:04:15 [[32minfo[39m]: [TLS] Skip 2026-09-03: already has data in Supabase
+2026-10-20 13:04:15 [[32minfo[39m]: [TLS] Skip 2026-09-04: already has data in Supabase
+2026-10-20 13:04:15 [[32minfo[39m]: [TLS] Skip 2026-09-05: already has data in Supabase
+2026-10-20 13:04:16 [[32minfo[39m]: [TLS] Skip 2026-09-06: already has data in Supabase
+2026-10-20 13:04:17 [[32minfo[39m]: [TLS] Skip 2026-09-07: already has data in Supabase
+2026-10-20 13:04:17 [[32minfo[39m]: [TLS] Skip 2026-09-08: already has data in Supabase
+2026-10-20 13:04:17 [[32minfo[39m]: [TLS] Skip 2026-09-09: already has data in Supabase
+2026-10-20 13:04:18 [[32minfo[39m]: [TLS] Skip 2026-09-10: already has data in Supabase
+2026-10-20 13:04:18 [[32minfo[39m]: [TLS] Skip 2026-09-11: already has data in Supabase
+2026-10-20 13:04:19 [[32minfo[39m]: [TLS] Skip 2026-09-12: already has data in Supabase
+2026-10-20 13:04:19 [[32minfo[39m]: [TLS] Skip 2026-09-13: already has data in Supabase
+2026-10-20 13:04:20 [[32minfo[39m]: [TLS] Skip 2026-09-14: already has data in Supabase
+2026-10-20 13:04:20 [[32minfo[39m]: [TLS] Skip 2026-09-15: already has data in Supabase
+2026-10-20 13:04:21 [[32minfo[39m]: [TLS] Skip 2026-09-16: already has data in Supabase
+2026-10-20 13:04:21 [[32minfo[39m]: [TLS] Skip 2026-09-17: already has data in Supabase
+2026-10-20 13:04:21 [[32minfo[39m]: [TLS] Skip 2026-09-18: already has data in Supabase
+2026-10-20 13:04:22 [[32minfo[39m]: [TLS] Skip 2026-09-19: already has data in Supabase
+2026-10-20 13:04:22 [[32minfo[39m]: [TLS] Skip 2026-09-20: already has data in Supabase
+2026-10-20 13:04:23 [[32minfo[39m]: [TLS] Skip 2026-09-21: already has data in Supabase
+2026-10-20 13:04:23 [[32minfo[39m]: [TLS] Skip 2026-09-22: already has data in Supabase
+2026-10-20 13:04:23 [[32minfo[39m]: [TLS] Skip 2026-09-23: already has data in Supabase
+2026-10-20 13:04:24 [[32minfo[39m]: [TLS] Skip 2026-09-24: already has data in Supabase
+2026-10-20 13:04:25 [[32minfo[39m]: [TLS] Skip 2026-09-25: already has data in Supabase
+2026-10-20 13:04:25 [[32minfo[39m]: [TLS] Skip 2026-09-26: already has data in Supabase
+2026-10-20 13:04:25 [[32minfo[39m]: [TLS] Skip 2026-09-27: already has data in Supabase
+2026-10-20 13:04:26 [[32minfo[39m]: [TLS] Skip 2026-09-28: already has data in Supabase
+2026-10-20 13:04:26 [[32minfo[39m]: [TLS] Skip 2026-09-29: already has data in Supabase
+2026-10-20 13:04:27 [[32minfo[39m]: [TLS] Skip 2026-09-30: already has data in Supabase
+2026-10-20 13:04:27 [[32minfo[39m]: [TLS] Skip 2026-10-01: already has data in Supabase
+2026-10-20 13:04:28 [[32minfo[39m]: [TLS] Skip 2026-10-02: already has data in Supabase
+2026-10-20 13:04:28 [[32minfo[39m]: [TLS] Skip 2026-10-03: already has data in Supabase
+2026-10-20 13:04:29 [[32minfo[39m]: [TLS] Skip 2026-10-04: already has data in Supabase
+2026-10-20 13:04:29 [[32minfo[39m]: [TLS] Skip 2026-10-05: already has data in Supabase
+2026-10-20 13:04:29 [[32minfo[39m]: [TLS] Skip 2026-10-06: already has data in Supabase
+2026-10-20 13:04:30 [[32minfo[39m]: [TLS] Skip 2026-10-07: already has data in Supabase
+2026-10-20 13:04:30 [[32minfo[39m]: [TLS] Skip 2026-10-08: already has data in Supabase
+2026-10-20 13:04:30 [[32minfo[39m]: [TLS] Skip 2026-10-09: already has data in Supabase
+2026-10-20 13:04:31 [[32minfo[39m]: [TLS] Skip 2026-10-10: already has data in Supabase
+2026-10-20 13:04:31 [[32minfo[39m]: [TLS] Skip 2026-10-11: already has data in Supabase
+2026-10-20 13:04:31 [[32minfo[39m]: [TLS] Skip 2026-10-12: already has data in Supabase
+2026-10-20 13:04:32 [[32minfo[39m]: [TLS] Skip 2026-10-13: already has data in Supabase
+2026-10-20 13:04:32 [[32minfo[39m]: [TLS] Skip 2026-10-14: already has data in Supabase
+2026-10-20 13:04:32 [[32minfo[39m]: [TLS] Skip 2026-10-15: already has data in Supabase
+2026-10-20 13:04:33 [[32minfo[39m]: [TLS] Skip 2026-10-16: already has data in Supabase
+2026-10-20 13:04:33 [[32minfo[39m]: [TLS] Skip 2026-10-17: already has data in Supabase
+2026-10-20 13:04:34 [[32minfo[39m]: [TLS] Skip 2026-10-18: already has data in Supabase
+2026-10-20 13:04:34 [[32minfo[39m]: [TLS] Skip 2026-10-19: already has data in Supabase
+2026-10-20 13:04:34 [[32minfo[39m]: Raw MSSQL pool connected for store "KUNAL ULWE" (103.178.127.38/KFW2526_B)
+2026-10-20 13:04:48 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-20: 889 rows upserted into Supabase
+2026-10-20 13:04:48 [[32minfo[39m]: [KUNAL ULWE] Synced 2026-10-20: 889 rows
+2026-10-20 13:04:48 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-01: already has data in Supabase
+2026-10-20 13:04:48 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-02: already has data in Supabase
+2026-10-20 13:04:48 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-03: already has data in Supabase
+2026-10-20 13:04:49 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-04: already has data in Supabase
+2026-10-20 13:04:49 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-05: already has data in Supabase
+2026-10-20 13:04:50 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-06: already has data in Supabase
+2026-10-20 13:04:50 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-07: already has data in Supabase
+2026-10-20 13:04:51 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-08: already has data in Supabase
+2026-10-20 13:04:51 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-09: already has data in Supabase
+2026-10-20 13:04:52 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-10: already has data in Supabase
+2026-10-20 13:04:52 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-11: already has data in Supabase
+2026-10-20 13:04:53 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-12: already has data in Supabase
+2026-10-20 13:04:53 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-13: already has data in Supabase
+2026-10-20 13:04:53 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-14: already has data in Supabase
+2026-10-20 13:04:54 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-15: already has data in Supabase
+2026-10-20 13:04:54 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-16: already has data in Supabase
+2026-10-20 13:04:54 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-17: already has data in Supabase
+2026-10-20 13:04:55 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-18: already has data in Supabase
+2026-10-20 13:04:55 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-19: already has data in Supabase
+2026-10-20 13:04:56 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-20: already has data in Supabase
+2026-10-20 13:04:56 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-21: already has data in Supabase
+2026-10-20 13:04:57 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-22: already has data in Supabase
+2026-10-20 13:04:57 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-23: already has data in Supabase
+2026-10-20 13:04:57 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-24: already has data in Supabase
+2026-10-20 13:04:58 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-25: already has data in Supabase
+2026-10-20 13:04:58 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-26: already has data in Supabase
+2026-10-20 13:04:58 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-27: already has data in Supabase
+2026-10-20 13:04:58 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-28: already has data in Supabase
+2026-10-20 13:04:59 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-29: already has data in Supabase
+2026-10-20 13:04:59 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-09-30: already has data in Supabase
+2026-10-20 13:04:59 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-01: already has data in Supabase
+2026-10-20 13:05:00 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-02: already has data in Supabase
+2026-10-20 13:05:00 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-03: already has data in Supabase
+2026-10-20 13:05:01 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-04: already has data in Supabase
+2026-10-20 13:05:01 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-05: already has data in Supabase
+2026-10-20 13:05:02 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-06: already has data in Supabase
+2026-10-20 13:05:02 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-07: already has data in Supabase
+2026-10-20 13:05:02 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-08: already has data in Supabase
+2026-10-20 13:05:03 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-09: already has data in Supabase
+2026-10-20 13:05:03 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-10: already has data in Supabase
+2026-10-20 13:05:04 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-11: already has data in Supabase
+2026-10-20 13:05:04 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-12: already has data in Supabase
+2026-10-20 13:05:05 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-13: already has data in Supabase
+2026-10-20 13:05:05 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-14: already has data in Supabase
+2026-10-20 13:05:05 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-15: already has data in Supabase
+2026-10-20 13:05:05 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-16: already has data in Supabase
+2026-10-20 13:05:06 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-17: already has data in Supabase
+2026-10-20 13:05:06 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-18: already has data in Supabase
+2026-10-20 13:05:07 [[32minfo[39m]: [KUNAL ULWE] Skip 2026-10-19: already has data in Supabase
+2026-10-20 13:05:07 [[32minfo[39m]: Raw MSSQL pool connected for store "BALAJI" (117.247.51.36/BW2526_B)
+2026-10-20 13:05:23 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-20: 313 rows upserted into Supabase
+2026-10-20 13:05:23 [[32minfo[39m]: [BALAJI] Synced 2026-10-20: 313 rows
+2026-10-20 13:05:23 [[32minfo[39m]: [BALAJI] Skip 2026-09-01: already has data in Supabase
+2026-10-20 13:05:23 [[32minfo[39m]: [BALAJI] Skip 2026-09-02: already has data in Supabase
+2026-10-20 13:05:24 [[32minfo[39m]: [BALAJI] Skip 2026-09-03: already has data in Supabase
+2026-10-20 13:05:24 [[32minfo[39m]: [BALAJI] Skip 2026-09-04: already has data in Supabase
+2026-10-20 13:05:24 [[32minfo[39m]: [BALAJI] Skip 2026-09-05: already has data in Supabase
+2026-10-20 13:05:24 [[32minfo[39m]: [BALAJI] Skip 2026-09-06: already has data in Supabase
+2026-10-20 13:05:25 [[32minfo[39m]: [BALAJI] Skip 2026-09-07: already has data in Supabase
+2026-10-20 13:05:25 [[32minfo[39m]: [BALAJI] Skip 2026-09-08: already has data in Supabase
+2026-10-20 13:05:25 [[32minfo[39m]: [BALAJI] Skip 2026-09-09: already has data in Supabase
+2026-10-20 13:05:26 [[32minfo[39m]: [BALAJI] Skip 2026-09-10: already has data in Supabase
+2026-10-20 13:05:26 [[32minfo[39m]: [BALAJI] Skip 2026-09-11: already has data in Supabase
+2026-10-20 13:05:26 [[32minfo[39m]: [BALAJI] Skip 2026-09-12: already has data in Supabase
+2026-10-20 13:05:27 [[32minfo[39m]: [BALAJI] Skip 2026-09-13: already has data in Supabase
+2026-10-20 13:05:27 [[32minfo[39m]: [BALAJI] Skip 2026-09-14: already has data in Supabase
+2026-10-20 13:05:27 [[32minfo[39m]: [BALAJI] Skip 2026-09-15: already has data in Supabase
+2026-10-20 13:05:28 [[32minfo[39m]: [BALAJI] Skip 2026-09-16: already has data in Supabase
+2026-10-20 13:05:29 [[32minfo[39m]: [BALAJI] Skip 2026-09-17: already has data in Supabase
+2026-10-20 13:05:29 [[32minfo[39m]: [BALAJI] Skip 2026-09-18: already has data in Supabase
+2026-10-20 13:05:29 [[32minfo[39m]: [BALAJI] Skip 2026-09-19: already has data in Supabase
+2026-10-20 13:05:30 [[32minfo[39m]: [BALAJI] Skip 2026-09-20: already has data in Supabase
+2026-10-20 13:05:30 [[32minfo[39m]: [BALAJI] Skip 2026-09-21: already has data in Supabase
+2026-10-20 13:05:30 [[32minfo[39m]: [BALAJI] Skip 2026-09-22: already has data in Supabase
+2026-10-20 13:05:30 [[32minfo[39m]: [BALAJI] Skip 2026-09-23: already has data in Supabase
+2026-10-20 13:05:31 [[32minfo[39m]: [BALAJI] Skip 2026-09-24: already has data in Supabase
+2026-10-20 13:05:31 [[32minfo[39m]: [BALAJI] Skip 2026-09-25: already has data in Supabase
+2026-10-20 13:05:31 [[32minfo[39m]: [BALAJI] Skip 2026-09-26: already has data in Supabase
+2026-10-20 13:05:32 [[32minfo[39m]: [BALAJI] Skip 2026-09-27: already has data in Supabase
+2026-10-20 13:05:32 [[32minfo[39m]: [BALAJI] Skip 2026-09-28: already has data in Supabase
+2026-10-20 13:05:32 [[32minfo[39m]: [BALAJI] Skip 2026-09-29: already has data in Supabase
+2026-10-20 13:05:33 [[32minfo[39m]: [BALAJI] Skip 2026-09-30: already has data in Supabase
+2026-10-20 13:05:33 [[32minfo[39m]: [BALAJI] Skip 2026-10-01: already has data in Supabase
+2026-10-20 13:05:33 [[32minfo[39m]: [BALAJI] Skip 2026-10-02: already has data in Supabase
+2026-10-20 13:05:34 [[32minfo[39m]: [BALAJI] Skip 2026-10-03: already has data in Supabase
+2026-10-20 13:05:34 [[32minfo[39m]: [BALAJI] Skip 2026-10-04: already has data in Supabase
+2026-10-20 13:05:35 [[32minfo[39m]: [BALAJI] Skip 2026-10-05: already has data in Supabase
+2026-10-20 13:05:35 [[32minfo[39m]: [BALAJI] Skip 2026-10-06: already has data in Supabase
+2026-10-20 13:05:36 [[32minfo[39m]: [BALAJI] Skip 2026-10-07: already has data in Supabase
+2026-10-20 13:05:36 [[32minfo[39m]: [BALAJI] Skip 2026-10-08: already has data in Supabase
+2026-10-20 13:05:36 [[32minfo[39m]: [BALAJI] Skip 2026-10-09: already has data in Supabase
+2026-10-20 13:05:36 [[32minfo[39m]: [BALAJI] Skip 2026-10-10: already has data in Supabase
+2026-10-20 13:05:37 [[32minfo[39m]: [BALAJI] Skip 2026-10-11: already has data in Supabase
+2026-10-20 13:05:37 [[32minfo[39m]: [BALAJI] Skip 2026-10-12: already has data in Supabase
+2026-10-20 13:05:38 [[32minfo[39m]: [BALAJI] Skip 2026-10-13: already has data in Supabase
+2026-10-20 13:05:38 [[32minfo[39m]: [BALAJI] Skip 2026-10-14: already has data in Supabase
+2026-10-20 13:05:38 [[32minfo[39m]: [BALAJI] Skip 2026-10-15: already has data in Supabase
+2026-10-20 13:05:39 [[32minfo[39m]: [BALAJI] Skip 2026-10-16: already has data in Supabase
+2026-10-20 13:05:39 [[32minfo[39m]: [BALAJI] Skip 2026-10-17: already has data in Supabase
+2026-10-20 13:05:40 [[32minfo[39m]: [BALAJI] Skip 2026-10-18: already has data in Supabase
+2026-10-20 13:05:40 [[32minfo[39m]: [BALAJI] Skip 2026-10-19: already has data in Supabase
+2026-10-20 13:05:40 [[32minfo[39m]: Raw MSSQL pool connected for store "MADHURA" (103.200.105.61/MDW2526_B)
+2026-10-20 13:05:46 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-20: 1049 rows upserted into Supabase
+2026-10-20 13:05:46 [[32minfo[39m]: [MADHURA] Synced 2026-10-20: 1049 rows
+2026-10-20 13:05:46 [[32minfo[39m]: [MADHURA] Skip 2026-09-01: already has data in Supabase
+2026-10-20 13:05:47 [[32minfo[39m]: [MADHURA] Skip 2026-09-02: already has data in Supabase
+2026-10-20 13:05:47 [[32minfo[39m]: [MADHURA] Skip 2026-09-03: already has data in Supabase
+2026-10-20 13:05:47 [[32minfo[39m]: [MADHURA] Skip 2026-09-04: already has data in Supabase
+2026-10-20 13:05:48 [[32minfo[39m]: [MADHURA] Skip 2026-09-05: already has data in Supabase
+2026-10-20 13:05:48 [[32minfo[39m]: [MADHURA] Skip 2026-09-06: already has data in Supabase
+2026-10-20 13:05:48 [[32minfo[39m]: [MADHURA] Skip 2026-09-07: already has data in Supabase
+2026-10-20 13:05:49 [[32minfo[39m]: [MADHURA] Skip 2026-09-08: already has data in Supabase
+2026-10-20 13:05:49 [[32minfo[39m]: [MADHURA] Skip 2026-09-09: already has data in Supabase
+2026-10-20 13:05:49 [[32minfo[39m]: [MADHURA] Skip 2026-09-10: already has data in Supabase
+2026-10-20 13:05:50 [[32minfo[39m]: [MADHURA] Skip 2026-09-11: already has data in Supabase
+2026-10-20 13:05:50 [[32minfo[39m]: [MADHURA] Skip 2026-09-12: already has data in Supabase
+2026-10-20 13:05:50 [[32minfo[39m]: [MADHURA] Skip 2026-09-13: already has data in Supabase
+2026-10-20 13:05:50 [[32minfo[39m]: [MADHURA] Skip 2026-09-14: already has data in Supabase
+2026-10-20 13:05:51 [[32minfo[39m]: [MADHURA] Skip 2026-09-15: already has data in Supabase
+2026-10-20 13:05:51 [[32minfo[39m]: [MADHURA] Skip 2026-09-16: already has data in Supabase
+2026-10-20 13:05:51 [[32minfo[39m]: [MADHURA] Skip 2026-09-17: already has data in Supabase
+2026-10-20 13:05:52 [[32minfo[39m]: [MADHURA] Skip 2026-09-18: already has data in Supabase
+2026-10-20 13:05:52 [[32minfo[39m]: [MADHURA] Skip 2026-09-19: already has data in Supabase
+2026-10-20 13:05:53 [[32minfo[39m]: [MADHURA] Skip 2026-09-20: already has data in Supabase
+2026-10-20 13:05:53 [[32minfo[39m]: [MADHURA] Skip 2026-09-21: already has data in Supabase
+2026-10-20 13:05:54 [[32minfo[39m]: [MADHURA] Skip 2026-09-22: already has data in Supabase
+2026-10-20 13:05:54 [[32minfo[39m]: [MADHURA] Skip 2026-09-23: already has data in Supabase
+2026-10-20 13:05:54 [[32minfo[39m]: [MADHURA] Skip 2026-09-24: already has data in Supabase
+2026-10-20 13:05:55 [[32minfo[39m]: [MADHURA] Skip 2026-09-25: already has data in Supabase
+2026-10-20 13:05:55 [[32minfo[39m]: [MADHURA] Skip 2026-09-26: already has data in Supabase
+2026-10-20 13:05:55 [[32minfo[39m]: [MADHURA] Skip 2026-09-27: already has data in Supabase
+2026-10-20 13:05:56 [[32minfo[39m]: [MADHURA] Skip 2026-09-28: already has data in Supabase
+2026-10-20 13:05:56 [[32minfo[39m]: [MADHURA] Skip 2026-09-29: already has data in Supabase
+2026-10-20 13:05:56 [[32minfo[39m]: [MADHURA] Skip 2026-09-30: already has data in Supabase
+2026-10-20 13:05:57 [[32minfo[39m]: [MADHURA] Skip 2026-10-01: already has data in Supabase
+2026-10-20 13:05:57 [[32minfo[39m]: [MADHURA] Skip 2026-10-02: already has data in Supabase
+2026-10-20 13:05:58 [[32minfo[39m]: [MADHURA] Skip 2026-10-03: already has data in Supabase
+2026-10-20 13:05:58 [[32minfo[39m]: [MADHURA] Skip 2026-10-04: already has data in Supabase
+2026-10-20 13:05:58 [[32minfo[39m]: [MADHURA] Skip 2026-10-05: already has data in Supabase
+2026-10-20 13:05:59 [[32minfo[39m]: [MADHURA] Skip 2026-10-06: already has data in Supabase
+2026-10-20 13:05:59 [[32minfo[39m]: [MADHURA] Skip 2026-10-07: already has data in Supabase
+2026-10-20 13:05:59 [[32minfo[39m]: [MADHURA] Skip 2026-10-08: already has data in Supabase
+2026-10-20 13:05:59 [[32minfo[39m]: [MADHURA] Skip 2026-10-09: already has data in Supabase
+2026-10-20 13:06:00 [[32minfo[39m]: [MADHURA] Skip 2026-10-10: already has data in Supabase
+2026-10-20 13:06:00 [[32minfo[39m]: [MADHURA] Skip 2026-10-11: already has data in Supabase
+2026-10-20 13:06:00 [[32minfo[39m]: [MADHURA] Skip 2026-10-12: already has data in Supabase
+2026-10-20 13:06:00 [[32minfo[39m]: [MADHURA] Skip 2026-10-13: already has data in Supabase
+2026-10-20 13:06:01 [[32minfo[39m]: [MADHURA] Skip 2026-10-14: already has data in Supabase
+2026-10-20 13:06:01 [[32minfo[39m]: [MADHURA] Skip 2026-10-15: already has data in Supabase
+2026-10-20 13:06:01 [[32minfo[39m]: [MADHURA] Skip 2026-10-16: already has data in Supabase
+2026-10-20 13:06:01 [[32minfo[39m]: [MADHURA] Skip 2026-10-17: already has data in Supabase
+2026-10-20 13:06:02 [[32minfo[39m]: [MADHURA] Skip 2026-10-18: already has data in Supabase
+2026-10-20 13:06:02 [[32minfo[39m]: [MADHURA] Skip 2026-10-19: already has data in Supabase
+2026-10-20 13:06:02 [[32minfo[39m]: Raw MSSQL pool connected for store "KUNAL KHARGHAR" (103.175.33.236/KFW2526_K)
+2026-10-20 13:06:19 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-20: 588 rows upserted into Supabase
+2026-10-20 13:06:19 [[32minfo[39m]: [KUNAL KHARGHAR] Synced 2026-10-20: 588 rows
+2026-10-20 13:06:19 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-01: already has data in Supabase
+2026-10-20 13:06:19 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-02: already has data in Supabase
+2026-10-20 13:06:20 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-03: already has data in Supabase
+2026-10-20 13:06:20 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-04: already has data in Supabase
+2026-10-20 13:06:21 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-05: already has data in Supabase
+2026-10-20 13:06:21 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-06: already has data in Supabase
+2026-10-20 13:06:21 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-07: already has data in Supabase
+2026-10-20 13:06:22 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-08: already has data in Supabase
+2026-10-20 13:06:22 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-09: already has data in Supabase
+2026-10-20 13:06:23 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-10: already has data in Supabase
+2026-10-20 13:06:23 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-11: already has data in Supabase
+2026-10-20 13:06:23 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-12: already has data in Supabase
+2026-10-20 13:06:24 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-13: already has data in Supabase
+2026-10-20 13:06:24 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-14: already has data in Supabase
+2026-10-20 13:06:24 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-15: already has data in Supabase
+2026-10-20 13:06:25 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-16: already has data in Supabase
+2026-10-20 13:06:25 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-17: already has data in Supabase
+2026-10-20 13:06:26 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-18: already has data in Supabase
+2026-10-20 13:06:26 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-19: already has data in Supabase
+2026-10-20 13:06:27 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-20: already has data in Supabase
+2026-10-20 13:06:27 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-21: already has data in Supabase
+2026-10-20 13:06:27 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-22: already has data in Supabase
+2026-10-20 13:06:28 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-23: already has data in Supabase
+2026-10-20 13:06:28 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-24: already has data in Supabase
+2026-10-20 13:06:28 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-25: already has data in Supabase
+2026-10-20 13:06:29 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-26: already has data in Supabase
+2026-10-20 13:06:29 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-27: already has data in Supabase
+2026-10-20 13:06:29 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-28: already has data in Supabase
+2026-10-20 13:06:30 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-29: already has data in Supabase
+2026-10-20 13:06:30 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-09-30: already has data in Supabase
+2026-10-20 13:06:30 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-01: already has data in Supabase
+2026-10-20 13:06:31 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-02: already has data in Supabase
+2026-10-20 13:06:31 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-03: already has data in Supabase
+2026-10-20 13:06:31 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-04: already has data in Supabase
+2026-10-20 13:06:32 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-05: already has data in Supabase
+2026-10-20 13:06:32 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-06: already has data in Supabase
+2026-10-20 13:06:32 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-07: already has data in Supabase
+2026-10-20 13:06:33 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-08: already has data in Supabase
+2026-10-20 13:06:33 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-09: already has data in Supabase
+2026-10-20 13:06:33 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-10: already has data in Supabase
+2026-10-20 13:06:34 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-11: already has data in Supabase
+2026-10-20 13:06:34 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-12: already has data in Supabase
+2026-10-20 13:06:34 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-13: already has data in Supabase
+2026-10-20 13:06:35 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-14: already has data in Supabase
+2026-10-20 13:06:35 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-15: already has data in Supabase
+2026-10-20 13:06:35 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-16: already has data in Supabase
+2026-10-20 13:06:36 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-17: already has data in Supabase
+2026-10-20 13:06:36 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-18: already has data in Supabase
+2026-10-20 13:06:36 [[32minfo[39m]: [KUNAL KHARGHAR] Skip 2026-10-19: already has data in Supabase
+2026-10-20 13:06:36 [[32minfo[39m]: All stores processed in 396.3s, status: success
+2026-10-21 13:00:00 [[32minfo[39m]: Raw MSSQL pool connected for store "FRIENDS" (103.164.240.66/FW2526_BN)
+2026-10-21 13:00:25 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-21: 803 rows upserted, 0 stale removed
+2026-10-21 13:00:25 [[32minfo[39m]: [FRIENDS] Synced 2026-10-21: 803 rows (0 stale removed)
+2026-10-21 13:00:52 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-09-01: 816 rows upserted, 0 stale removed
+2026-10-21 13:00:52 [[32minfo[39m]: [FRIENDS] Verified 2026-09-01: 816 rows, no changes needed
+2026-10-21 13:01:23 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-09-02: 816 rows upserted, 0 stale removed
+2026-10-21 13:01:23 [[32minfo[39m]: [FRIENDS] Verified 2026-09-02: 816 rows, no changes needed
+2026-10-21 13:01:50 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-09-03: 815 rows upserted, 0 stale removed
+2026-10-21 13:01:50 [[32minfo[39m]: [FRIENDS] Verified 2026-09-03: 815 rows, no changes needed
+2026-10-21 13:02:17 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-09-04: 815 rows upserted, 0 stale removed
+2026-10-21 13:02:17 [[32minfo[39m]: [FRIENDS] Verified 2026-09-04: 815 rows, no changes needed
+2026-10-21 13:02:48 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-09-05: 827 rows upserted, 0 stale removed
+2026-10-21 13:02:48 [[32minfo[39m]: [FRIENDS] Verified 2026-09-05: 827 rows, no changes needed
+2026-10-22 16:00:00 [[32minfo[39m]: Raw MSSQL pool connected for store "FRIENDS" (103.164.240.66/FW2526_BN)
+2026-10-22 16:00:42 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-22: 807 rows upserted, 0 stale removed
+2026-10-22 16:00:42 [[32minfo[39m]: [FRIENDS] Synced 2026-10-22: 807 rows (0 stale removed)
+2026-10-22 16:01:40 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-15: 828 rows upserted, 0 stale removed
+2026-10-22 16:01:40 [[32minfo[39m]: [FRIENDS] Verified 2026-10-15: 828 rows, no changes needed
+2026-10-22 16:02:28 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-16: 825 rows upserted, 0 stale removed
+2026-10-22 16:02:28 [[32minfo[39m]: [FRIENDS] Verified 2026-10-16: 825 rows, no changes needed
+2026-10-22 16:03:35 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-17: 828 rows upserted, 0 stale removed
+2026-10-22 16:03:35 [[32minfo[39m]: [FRIENDS] Verified 2026-10-17: 828 rows, no changes needed
+2026-10-22 16:04:16 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-18: 821 rows upserted, 0 stale removed
+2026-10-22 16:04:16 [[32minfo[39m]: [FRIENDS] Verified 2026-10-18: 821 rows, no changes needed
+2026-10-22 16:05:03 [[32minfo[39m]: [FRIENDS] Stock balance sync complete for 2026-10-19: 817 rows upserted, 0 stale removed
+2026-10-22 16:05:03 [[32minfo[39m]: [FRIENDS] Verified 2026-10-19: 817 rows, no changes needed
+2026-10-22 16:06:02 [[31merror[39m]: [FRIENDS] Sync failed: read ECONNRESET
+2026-10-22 16:06:02 [[32minfo[39m]: Raw MSSQL pool connected for store "TLS" (111.125.249.72/VW2526_B)
+2026-10-22 16:06:23 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-22: 954 rows upserted, 0 stale removed
+2026-10-22 16:06:23 [[32minfo[39m]: [TLS] Synced 2026-10-22: 954 rows (0 stale removed)
+2026-10-22 16:06:37 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-15: 959 rows upserted, 0 stale removed
+2026-10-22 16:06:37 [[32minfo[39m]: [TLS] Verified 2026-10-15: 959 rows, no changes needed
+2026-10-22 16:06:58 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-16: 960 rows upserted, 0 stale removed
+2026-10-22 16:06:58 [[32minfo[39m]: [TLS] Verified 2026-10-16: 960 rows, no changes needed
+2026-10-22 16:07:11 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-17: 964 rows upserted, 0 stale removed
+2026-10-22 16:07:11 [[32minfo[39m]: [TLS] Verified 2026-10-17: 964 rows, no changes needed
+2026-10-22 16:07:25 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-18: 959 rows upserted, 0 stale removed
+2026-10-22 16:07:25 [[32minfo[39m]: [TLS] Verified 2026-10-18: 959 rows, no changes needed
+2026-10-22 16:07:36 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-19: 959 rows upserted, 0 stale removed
+2026-10-22 16:07:36 [[32minfo[39m]: [TLS] Verified 2026-10-19: 959 rows, no changes needed
+2026-10-22 16:07:49 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-20: 954 rows upserted, 0 stale removed
+2026-10-22 16:07:49 [[32minfo[39m]: [TLS] Verified 2026-10-20: 954 rows, no changes needed
+2026-10-22 16:08:04 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-10-21: 958 rows upserted, 0 stale removed
+2026-10-22 16:08:04 [[32minfo[39m]: [TLS] Verified 2026-10-21: 958 rows, no changes needed
+2026-10-22 16:08:04 [[32minfo[39m]: Raw MSSQL pool connected for store "KUNAL ULWE" (103.178.127.38/KFW2526_B)
+2026-10-22 16:08:26 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-22: 884 rows upserted, 0 stale removed
+2026-10-22 16:08:26 [[32minfo[39m]: [KUNAL ULWE] Synced 2026-10-22: 884 rows (0 stale removed)
+2026-10-22 16:08:49 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-15: 876 rows upserted, 0 stale removed
+2026-10-22 16:08:49 [[32minfo[39m]: [KUNAL ULWE] Verified 2026-10-15: 876 rows, no changes needed
+2026-10-22 16:09:16 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-16: 881 rows upserted, 0 stale removed
+2026-10-22 16:09:16 [[32minfo[39m]: [KUNAL ULWE] Verified 2026-10-16: 881 rows, no changes needed
+2026-10-22 16:09:35 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-17: 896 rows upserted, 0 stale removed
+2026-10-22 16:09:35 [[32minfo[39m]: [KUNAL ULWE] Verified 2026-10-17: 896 rows, no changes needed
+2026-10-22 16:09:59 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-18: 890 rows upserted, 0 stale removed
+2026-10-22 16:09:59 [[32minfo[39m]: [KUNAL ULWE] Verified 2026-10-18: 890 rows, no changes needed
+2026-10-22 16:10:14 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-19: 904 rows upserted, 0 stale removed
+2026-10-22 16:10:14 [[32minfo[39m]: [KUNAL ULWE] Verified 2026-10-19: 904 rows, no changes needed
+2026-10-22 16:10:36 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-20: 902 rows upserted, 0 stale removed
+2026-10-22 16:10:36 [[32minfo[39m]: [KUNAL ULWE] Verified 2026-10-20: 902 rows, no changes needed
+2026-10-22 16:10:53 [[32minfo[39m]: [KUNAL ULWE] Stock balance sync complete for 2026-10-21: 892 rows upserted, 0 stale removed
+2026-10-22 16:10:53 [[32minfo[39m]: [KUNAL ULWE] Verified 2026-10-21: 892 rows, no changes needed
+2026-10-22 16:10:54 [[32minfo[39m]: Raw MSSQL pool connected for store "BALAJI" (117.247.51.36/BW2526_B)
+2026-10-22 16:11:04 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-22: 321 rows upserted, 0 stale removed
+2026-10-22 16:11:04 [[32minfo[39m]: [BALAJI] Synced 2026-10-22: 321 rows (0 stale removed)
+2026-10-22 16:11:25 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-15: 322 rows upserted, 0 stale removed
+2026-10-22 16:11:25 [[32minfo[39m]: [BALAJI] Verified 2026-10-15: 322 rows, no changes needed
+2026-10-22 16:11:45 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-16: 319 rows upserted, 0 stale removed
+2026-10-22 16:11:45 [[32minfo[39m]: [BALAJI] Verified 2026-10-16: 319 rows, no changes needed
+2026-10-22 16:12:02 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-17: 318 rows upserted, 0 stale removed
+2026-10-22 16:12:02 [[32minfo[39m]: [BALAJI] Verified 2026-10-17: 318 rows, no changes needed
+2026-10-22 16:12:17 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-18: 315 rows upserted, 0 stale removed
+2026-10-22 16:12:17 [[32minfo[39m]: [BALAJI] Verified 2026-10-18: 315 rows, no changes needed
+2026-10-22 16:12:34 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-19: 313 rows upserted, 0 stale removed
+2026-10-22 16:12:34 [[32minfo[39m]: [BALAJI] Verified 2026-10-19: 313 rows, no changes needed
+2026-10-22 16:12:52 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-20: 326 rows upserted, 0 stale removed
+2026-10-22 16:12:52 [[32minfo[39m]: [BALAJI] Verified 2026-10-20: 326 rows, no changes needed
+2026-10-22 16:13:02 [[33mwarn[39m]: [BALAJI] Removed 5 stale row(s) for 2026-10-21 (no longer match current SQL Server data)
+2026-10-22 16:13:02 [[32minfo[39m]: [BALAJI] Stock balance sync complete for 2026-10-21: 321 rows upserted, 5 stale removed
+2026-10-22 16:13:02 [[33mwarn[39m]: [BALAJI] Reconciled 2026-10-21: 321 rows, 5 stale removed
+2026-10-22 16:13:02 [[32minfo[39m]: Raw MSSQL pool connected for store "MADHURA" (103.200.105.61/MDW2526_B)
+2026-10-22 16:13:13 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-22: 1021 rows upserted, 0 stale removed
+2026-10-22 16:13:13 [[32minfo[39m]: [MADHURA] Synced 2026-10-22: 1021 rows (0 stale removed)
+2026-10-22 16:13:27 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-15: 1045 rows upserted, 0 stale removed
+2026-10-22 16:13:27 [[32minfo[39m]: [MADHURA] Verified 2026-10-15: 1045 rows, no changes needed
+2026-10-22 16:13:48 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-16: 1054 rows upserted, 0 stale removed
+2026-10-22 16:13:48 [[32minfo[39m]: [MADHURA] Verified 2026-10-16: 1054 rows, no changes needed
+2026-10-22 16:14:08 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-17: 1049 rows upserted, 0 stale removed
+2026-10-22 16:14:08 [[32minfo[39m]: [MADHURA] Verified 2026-10-17: 1049 rows, no changes needed
+2026-10-22 16:14:30 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-18: 1046 rows upserted, 0 stale removed
+2026-10-22 16:14:30 [[32minfo[39m]: [MADHURA] Verified 2026-10-18: 1046 rows, no changes needed
+2026-10-22 16:14:50 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-19: 1051 rows upserted, 0 stale removed
+2026-10-22 16:14:50 [[32minfo[39m]: [MADHURA] Verified 2026-10-19: 1051 rows, no changes needed
+2026-10-22 16:15:12 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-20: 1050 rows upserted, 0 stale removed
+2026-10-22 16:15:12 [[32minfo[39m]: [MADHURA] Verified 2026-10-20: 1050 rows, no changes needed
+2026-10-22 16:15:32 [[32minfo[39m]: [MADHURA] Stock balance sync complete for 2026-10-21: 1031 rows upserted, 0 stale removed
+2026-10-22 16:15:32 [[32minfo[39m]: [MADHURA] Verified 2026-10-21: 1031 rows, no changes needed
+2026-10-22 16:15:32 [[32minfo[39m]: Raw MSSQL pool connected for store "KUNAL KHARGHAR" (103.175.33.236/KFW2526_K)
+2026-10-22 16:15:54 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-22: 588 rows upserted, 0 stale removed
+2026-10-22 16:15:54 [[32minfo[39m]: [KUNAL KHARGHAR] Synced 2026-10-22: 588 rows (0 stale removed)
+2026-10-22 16:16:21 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-15: 590 rows upserted, 0 stale removed
+2026-10-22 16:16:21 [[32minfo[39m]: [KUNAL KHARGHAR] Verified 2026-10-15: 590 rows, no changes needed
+2026-10-22 16:16:48 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-16: 595 rows upserted, 0 stale removed
+2026-10-22 16:16:48 [[32minfo[39m]: [KUNAL KHARGHAR] Verified 2026-10-16: 595 rows, no changes needed
+2026-10-22 16:17:14 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-17: 604 rows upserted, 0 stale removed
+2026-10-22 16:17:14 [[32minfo[39m]: [KUNAL KHARGHAR] Verified 2026-10-17: 604 rows, no changes needed
+2026-10-22 16:17:44 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-18: 600 rows upserted, 0 stale removed
+2026-10-22 16:17:44 [[32minfo[39m]: [KUNAL KHARGHAR] Verified 2026-10-18: 600 rows, no changes needed
+2026-10-22 16:18:12 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-19: 591 rows upserted, 0 stale removed
+2026-10-22 16:18:12 [[32minfo[39m]: [KUNAL KHARGHAR] Verified 2026-10-19: 591 rows, no changes needed
+2026-10-22 16:18:39 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-20: 600 rows upserted, 0 stale removed
+2026-10-22 16:18:39 [[32minfo[39m]: [KUNAL KHARGHAR] Verified 2026-10-20: 600 rows, no changes needed
+2026-10-22 16:19:12 [[32minfo[39m]: [KUNAL KHARGHAR] Stock balance sync complete for 2026-10-21: 597 rows upserted, 0 stale removed
+2026-10-22 16:19:12 [[32minfo[39m]: [KUNAL KHARGHAR] Verified 2026-10-21: 597 rows, no changes needed
+2026-10-22 16:19:12 [[32minfo[39m]: All stores processed in 1151.6s, status: partial_failure

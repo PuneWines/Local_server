@@ -1,0 +1,9 @@
+[
+  {
+    "name": "YOUR_STORE_NAME",
+    "server": "your-sql-server-host-or-ip",
+    "database": "your-database-name",
+    "user": "sa",
+    "password": "your-password"
+  }
+]

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock Sync Monitor</title>
+  <link rel="stylesheet" href="monitor.css">
+  <script src="monitor.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <div>
+        <h1>Stock Sync Monitor</h1>
+        <p class="sub">Store SQL Servers &rarr; Supabase <code>stock_balance</code></p>
+      </div>
+    </div>
+    <div class="controls">
+      <label class="field">Range
+        <select id="range">
+          <option value="7">7 days</option>
+          <option value="15" selected>15 days</option>
+          <option value="30">30 days</option>
+          <option value="60">60 days</option>
+        </select>
+      </label>
+      <label class="toggle"><input type="checkbox" id="auto" checked> Auto-refresh</label>
+      <button id="refresh" class="btn">Refresh</button>
+      <button id="keyBtn" class="btn ghost" title="Admin key for re-sync / compare">Key</button>
+      <button id="themeBtn" class="btn ghost" title="Toggle theme" aria-label="Toggle theme">◐</button>
+    </div>
+  </header>
+
+  <main>
+    <div id="banner" class="banner" hidden></div>
+
+    <section class="kpis" id="kpis" aria-label="Summary"></section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <h2>Shop-wise sync matrix</h2>
+        <span class="muted" id="updated"></span>
+      </div>
+      <div class="legend" id="legend"></div>
+      <div class="matrix-wrap"><table class="matrix" id="matrix"></table></div>
+      <p class="hint">Click any cell for details, a live SQL&nbsp;Server vs Supabase comparison, or to re-sync that day.</p>
+    </section>
+
+    <section class="stores" id="stores" aria-label="Stores"></section>
+
+    <section class="panel">
+      <div class="panel-head"><h2>Recent sync runs</h2></div>
+      <div class="table-wrap"><table class="list" id="history"></table></div>
+    </section>
+
+    <section class="panel" id="jobsPanel" hidden>
+      <div class="panel-head"><h2>Dashboard re-sync jobs</h2></div>
+      <div id="jobs"></div>
+    </section>
+  </main>
+
+  <aside class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-inner">
+      <button class="close" id="drawerClose" aria-label="Close">&times;</button>
+      <div id="drawerBody"></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim" hidden></div>
+  <div class="toast" id="toast" hidden></div>
+</body>
+</html>

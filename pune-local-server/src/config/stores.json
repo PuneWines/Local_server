@@ -1,0 +1,44 @@
+[
+  {
+    "name": "FRIENDS",
+    "server": "103.164.240.66",
+    "database": "FW2526_BN",
+    "user": "sa",
+    "password": "TEKNIK@1992"
+  },
+  {
+    "name": "TLS",
+    "server": "111.125.249.72",
+    "database": "VW2526_B",
+    "user": "sa",
+    "password": "TEKNIK@1992"
+  },
+  {
+    "name": "KUNAL ULWE",
+    "server": "103.178.127.38",
+    "database": "KFW2526_B",
+    "user": "sa",
+    "password": "TEKNIK@1992"
+  },
+  {
+    "name": "BALAJI",
+    "server": "117.247.51.36",
+    "database": "BW2526_B",
+    "user": "sa",
+    "password": "TEKNIK@1992"
+  },
+  {
+    "name": "MADHURA",
+    "server": "103.200.105.61",
+    "database": "MDW2526_B",
+    "user": "sa",
+    "password": "TEKNIK@1992"
+  },
+  {
+    "name": "KUNAL KHARGHAR",
+    "server": "103.175.32.236",
+    "database": "KFW2526_KN",
+    "user": "sa",
+    "password": "TEKNIK@1992"
+  }
+]

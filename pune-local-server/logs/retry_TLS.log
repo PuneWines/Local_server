@@ -1,0 +1,4 @@
+2026-12-24 16:08:16 [[32minfo[39m]: Sync started — mode: explicit dates (33), trigger: manual, stores: TLS(33d)
+2026-12-24 16:08:18 [[32minfo[39m]: Raw MSSQL pool connected for store "TLS" (111.125.249.72/VW2526_B)
+2026-12-24 16:08:44 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-09-24: 1024 rows upserted, 0 stale removed
+2026-12-24 16:09:00 [[32minfo[39m]: [TLS] Stock balance sync complete for 2026-09-25: 1020 rows upserted, 0 stale removed
